@@ -1,0 +1,1 @@
+CSS is Cascading Style Sheets. Makes websites beautiful. As an example, and to see what exactly CSS can do, we'll work on HTML Links.
