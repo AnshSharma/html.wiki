@@ -22,4 +22,4 @@ Now type `<h` (you don't even need to type `html`, just type `h`. As soon as you
 
 Press <kbd>Tab</kbd> two times and see the magic!
 
-
+Finally, put something between the title tags and the body tags and save the document as `index.html` in your folder.
