@@ -12,3 +12,7 @@ To begin with, this is GitHub. It's just like Facebook. The slight difference is
 Hey curious learner, why not! Everyone wants to have a cool website (along with a fidget spinner) these days. (And no, Amazon isn't giving them together) First we're going to download some cool softwares, which would help you to code faster.
 
 You can try either [Notepad++](https://notepad-plus-plus.org/) or [Sublime Text](https://www.sublimetext.com/). I, personally, use Sublime Text for coding in HTML.
+
+### Read more:
+
+[Getting started with Sublime Text &rarr;](https://github.com/AnshSharma/html/wiki/Getting-started-with-Sublime-Text)
