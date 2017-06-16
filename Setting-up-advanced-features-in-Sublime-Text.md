@@ -49,4 +49,4 @@ My favorite! Suppose you want to put some background color in your webpage, and 
 * Do a google search. "What's the hex-code for sky blue?"
 * Install a Sublime Text Package! Woohoo! Do this: `Command Palette > pcip > ColorPicker`
 
-To use it: `Command Palette > cp`
+To use it: `Command Palette > cp` (`cp` is short for `ColorPicker`)
