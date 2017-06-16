@@ -39,3 +39,14 @@ Highly simplifies the task of creating new files using Sublime Text. Let's insta
 After the installation, if I remember correctly, it'll ask you to restart Sublime Text. Once you're done, press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>N</kbd> for a new file. The plus point of this is (if you glance at the bottom bar) it's creating the new file in the same folder you've loaded, so say bye-bye to creating a new file and saving it in the correct folder.
 
 ### Installing AutoFileName
+
+Do you remember the time when you type `<img src=" ">` and look up folder just because you forgot the name of the image file? Time-wasting, isn't it? Do this: `Command Palette > pcip > AutoFileName`. Problem solved. Like a boss.
+
+### Installing ColorPicker
+
+My favorite! Suppose you want to put some background color in your webpage, and you do: `<body background=" ">`. Now what to fill in between the double apostrophe marks? Those weird combination of letters and numbers are called hex-codes, but you don't remember what's the code for blue (don't worry nobody does). So you've two options:
+
+* Do a google search. "What's the hex-code for sky blue?"
+* Install a Sublime Text Package! Woohoo! Do this: `Command Palette > pcip > ColorPicker`
+
+To use it: `Command Palette > cp`
