@@ -50,3 +50,7 @@ My favorite! Suppose you want to put some background color in your webpage, and 
 * Install a Sublime Text Package! Woohoo! Do this: `Command Palette > pcip > ColorPicker`
 
 To use it: `Command Palette > cp` (`cp` is short for `ColorPicker`)
+
+### Read more:
+
+[Changing the display font in Sublime Text &rarr;](https://github.com/AnshSharma/html/wiki/Changing-the-display-font-in-Sublime-Text)
