@@ -1,5 +1,3 @@
-Welcome to HTML section. If this is the first time you're visiting here and you can't make head or tail of this, I'd like you to read the [first page](https://github.com/AnshSharma/html/wiki/In-the-beginning).
-
 ## Familiarizing yourself with Sublime Text
 
 * [Getting started with Sublime Text](https://github.com/AnshSharma/html/wiki/Getting-started-with-Sublime-Text)
