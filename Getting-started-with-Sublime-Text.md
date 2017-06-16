@@ -18,8 +18,12 @@ Basically what you've done is that you've told Sublime Text that the language yo
 
 Now type `<h` (you don't even need to type `html`, just type `h`. As soon as you do that, you'll see a menu like this:
 
-![Screenshot](http://i.imgur.com/4bTz8Z0.jpg)
+![Screenshot](http://i.imgur.com/x4N7oWm.png)
 
 Press <kbd>Tab</kbd> two times and see the magic!
 
 Finally, put something between the title tags and the body tags and save the document as `index.html` in your folder.
+
+### Read more:
+
+[Setting up advanced features in Sublime Text &rarr;](https://github.com/AnshSharma/html/wiki/Setting-up-advanced-features-in-Sublime-Text)
