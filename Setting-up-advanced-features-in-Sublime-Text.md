@@ -22,7 +22,7 @@ Once you start coding large documents, you might find a need for more themes, pe
 
 Bring up Command Palette, then `pcip`, then `ColorSublime`. Let it install (you can check the installation progress at the bottom of the window).
 
-After `ColorSublime` has installed, bring up Command Palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>). Start typing `ColorSublime'.
+After `ColorSublime` has installed, bring up Command Palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>). Start typing `ColorSublime`.
 
 ![](http://i.imgur.com/tyzM0di.png)
 
