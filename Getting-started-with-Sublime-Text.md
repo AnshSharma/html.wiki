@@ -24,6 +24,21 @@ Press <kbd>Tab</kbd> two times and see the magic!
 
 Finally, put something between the title tags and the body tags and save the document as `index.html` in your folder.
 
+Why don't we match our files. My `index.html` after doing all this looks like this:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>My good ole webpage</title>
+</head>
+<body>
+	Hello, I'm Ansh Sharma. Welcome to my website :-)
+</body>
+</html>
+
+```
+
 ### Read more:
 
 [Setting up advanced features in Sublime Text &rarr;](https://github.com/AnshSharma/html/wiki/Setting-up-advanced-features-in-Sublime-Text)
