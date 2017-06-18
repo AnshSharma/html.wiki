@@ -40,7 +40,7 @@ After the installation, if I remember correctly, it'll ask you to restart Sublim
 
 ### Installing AutoFileName
 
-Do you remember the time when you type `<img src=" ">` and look up folder just because you forgot the name of the image file? Time-wasting, isn't it? Do this: `Command Palette > pcip > AutoFileName`. Problem solved. Like a boss.
+Do you remember the time when you type `<img src=" ">` and look up folders just because you forgot the name of the image file? Time-wasting, isn't it? Do this: `Command Palette > pcip > AutoFileName`. Problem solved. Like a boss.
 
 ### Installing ColorPicker
 
