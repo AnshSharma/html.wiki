@@ -31,3 +31,11 @@ Create a new file by <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>N</kbd>. In the bar tha
 ## Linking this file to our HTML file
 
 Before we start coding our CSS file, we need to tell our HTML file that it should check out `style.css` and follow the code that's written there to get beautiful. To do that, go to your `index.html` file.
+
+In the `<head>` section of your html document, start typing `<link` and press <kbd>Tab</kbd>, Sublime Text should've auto-completed it to:
+
+```html
+<link rel="stylesheet" type="text/css" href="">
+```
+
+With a menu (thanks to us, we've already installed [AutoFileName](https://github.com/AnshSharma/html/wiki/Setting-up-advanced-features-in-Sublime-Text#installing-autofilename)). Click on `style.css` and you're done. Remember to save your work from time-to-time by pressing <kbd>Ctrl</kbd>+<kbd>S</kbd>.
