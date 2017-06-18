@@ -39,3 +39,7 @@ In the `<head>` section of your html document, start typing `<link` and press <k
 ```
 
 With a menu (thanks to us, we've already installed [AutoFileName](https://github.com/AnshSharma/html/wiki/Setting-up-advanced-features-in-Sublime-Text#installing-autofilename)). Click on `style.css` and you're done. Remember to save your work from time-to-time by pressing <kbd>Ctrl</kbd>+<kbd>S</kbd>.
+
+### My code so far:
+
+![code](http://i.imgur.com/sN7WcRG.png)
