@@ -52,3 +52,7 @@ Press the <kbd>Enter</kbd> key and put in this: `"font_face": "Anonymous Pro",` 
 ```
 
 Hit <kbd>Ctrl</kbd>+<kbd>S</kbd>. Your fonts have been changed successfully. Congrats! You've conquered Sublime Text. More shortcuts as we go along learning other things.
+
+### Read more:
+
+[So, what's CSS? &rarr;](https://github.com/AnshSharma/html/wiki/So,-what's-CSS%3F)
