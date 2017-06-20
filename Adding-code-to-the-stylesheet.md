@@ -35,7 +35,7 @@ a {
 
 Remember the [ColorPicker](https://github.com/AnshSharma/html/wiki/Setting-up-advanced-features-in-Sublime-Text#installing-colorpicker) package we installed? Time to use it. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> to bring up Command Palette and then type `cp`. Press <kbd>Enter</kbd>. Choose the color you want as the text color, press OK.
 
-> 💡 **Remember** to put a semicolon after the hex-code.
+> 💡 **Remember** to put a semicolon after the hex-code. Also, notice how my `color` is shifted slightly towards the right? Achieve that by pressing the <kbd>Tab</kbd> key.
 
 The final code should look similar to:
 
@@ -45,3 +45,38 @@ a {
 }
 ```
 > 💡 `#ff0000` is the same as `#FF0000`, **hex-codes aren't case sensitive**.
+
+I want to remove the underline from my HTML links, so I'll add `text-decoration: none;` in the second line.
+
+```css
+a {
+    color: #ff0000;
+    text-decoration: none;
+}
+```
+
+Save your `style.css` and then try refreshing the page now on Google Chrome (or any other web browser); your links now look different.
+
+## Customizing the entire body
+
+Using `body` will help us to change the look of the entire body at once, especially useful when customizing fonts, for instance:
+
+```css
+body {
+    font-family: Arial;
+}
+```
+> 💡 Be sure to note that I used `font-family` and not `font` while changing the font.
+
+## Adding `a:hover`
+
+Now that I've my links changed to a orange color, I'd like that when I bring my mouse over the links, it should highlight the link with a light yellow color. So the event we're talking about here is `hover`, which can be achieved using:
+
+```css
+a:hover {
+ background-color: #feff64;
+}
+```
+If you're confused, here's what my CSS code looks so far: [https://raw.githubusercontent.com/AnshSharma/html/master/css/%20style1.css](https://raw.githubusercontent.com/AnshSharma/html/master/css/%20style1.css)
+
+Save the file and again refresh the page in your browser, try bringing the mouse over the link, see how it gets highlighted. Try experimenting with colors.
